@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;200;300;400;500;700&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <script src="https://unpkg.com/zooming/build/zooming.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/simple-parallax-js/dist/simpleParallax.min.js"
+      defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer></script>
+    <script src="./script.js" defer></script>
+    <title>カフェサイト</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo"><a href="/" class="logo-text">
+          K cafe
+        </a>
+        </div>
+        <nav class="header__nav" aria-label="メニュー">
+          <ul class="header__nav--list">
+            <li>
+              <a href="#service">サービス</a>
+            </li>
+            <li>
+              <a href="#search">店舗検索</a>
+            </li>
+            <li>
+              <a href="#menu">メニュー</a>
+            </li>
+          </ul>
+        </nav>
+        <span class="header__mbsearch fa-solid fa-magnifying-glass"
+          aria-hidden="true"></span>
+      </div>
+    </header>
+    <main>
+      <section class="splide" aria-label="ピックアップコンテンツ">
+        <div class="splide__track">
+          <ul class="splide__list">
+            <li class="splide__slide"><a href="#">
+                <img src="./images/top1.jpg"
+                  width="1280" height="550" alt="香り高いスペシャルティコーヒー" loading="lazy">
+              </a></li>
+            <li class="splide__slide"><a href="#">
+                <img src="./images/top2.jpg"
+                  width="1280" height="550" alt="とろける自家製ガトーショコラ" loading="lazy">
+              </a></li>
+            <li class="splide__slide"><a href="#">
+                <img src="./images/top3.jpg"
+                  width="1280" height="550" alt="居心地の良いカフェ空間" loading="lazy">
+              </a></li>
+            <li class="splide__slide"><a href="#">
+                <img src="./images/top4.jpg"
+                  width="1280" height="550" alt="焼きたてクロワッサン" loading="lazy">
+              </a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="news">
+        <div class="news__wrap">
+          <div class="news__wrap--left">
+            <h2 class="news-title">お知らせ</h2>
+            <ul class="news__list">
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.04.01</p>
+                  <p class="news__title">季節限定・蜂蜜ラテが新登場！</p>
+                </a>
+              </li>
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.03.26</p>
+                  <p class="news__title">オリジナルマグカップ販売スタート</p>
+                </a>
+              </li>
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.03.20</p>
+                  <p class="news__title">人気のベリーブレンドが期間限定で復活</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="news__wrap--right">
+            <h2 class="news-title">店舗からのお知らせ</h2>
+            <ul class="news__list">
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.04.01</p>
+                  <p class="news__title">営業時間変更のお知らせ</p>
+                </a>
+              </li>
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.03.24</p>
+                  <p class="news__title">新店舗「K cafe 新宿店」オープン！</p>
+                </a>
+              </li>
+              <li class="news__item">
+                <a class="news__link" href="#">
+                  <p class="news__date">2023.02.28</p>
+                  <p class="news__title">季節キャンペーン対象店舗を更新しました</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="menu">
+        <h2 class="section-title">MENU</h2>
+        <div class="menu__wrap">
+          <div class="menu__wrap--list">
+            <img src="./images/img1.jpg" alt="コーヒー"
+              width="1080" height="1080" class="js-zooming">
+            <p>自家焙煎ブレンド</p>
+          </div>
+          <div class="menu__wrap--list">
+            <img src="./images/img2.jpg"
+              alt="期間限定メニュー" width="1080" height="1080" class="js-zooming">
+            <p>季節のスペシャルドリンク</p>
+          </div>
+          <div class="menu__wrap--list">
+            <img src="./images/img3.jpg"
+              alt="サンドイッチ" width="1080" height="1080" class="js-zooming">
+            <p>K cafe サンド</p>
+          </div>
+          <div class="menu__wrap--list">
+            <img src="./images/img4.jpg"
+              alt="ハンバーガー" width="1080" height="1080" class="js-zooming">
+            <p>K バーガー</p>
+          </div>
+          <div class="menu__wrap--list">
+            <img src="./images/img5.jpg"
+              alt="朝食メニュー" width="1080" height="1080" class="js-zooming">
+            <p>モーニングプレート</p>
+          </div>
+          <div class="menu__wrap--list">
+            <img src="./images/img6.jpg" alt="デザート"
+              width="1080" height="1080" class="js-zooming">
+            <p>自家製スイーツ</p>
+          </div>
+        </div>
+      </section>
+      <section class="campaign">
+        <div class="campaign__wrap">
+          <div class="campaign__left">
+            <p class="campaign__left--subtitle">期間限定</p>
+            <h3 class="campaign__left--title">はちみつレモンスムージー</h3>
+            <p class="campaign__left--detail">
+              爽やかなレモンとはちみつをバランス良く合わせた、ほのかな甘さとキレのある酸味が楽しめる一杯。氷と一緒にブレンドすることで、すっきりとした後味に仕上げています。
+            </p>
+            <a href="#" class="campaign__left--button">View More</a>
+          </div>
+          <div class="campaign__right">
+            <img src="./images/img7.jpg" alt=""
+              class="js-zooming campaign__right--image" width="547"
+              height="346">
+          </div>
+        </div>
+        <div class="campaign__wrap">
+          <div class="campaign__left">
+            <p class="campaign__left--subtitle">おすすめ</p>
+            <h3 class="campaign__left--title">抹茶チーズケーキ</h3>
+            <p class="campaign__left--detail">
+              濃厚なチーズのコクと抹茶の香りが調和した、大人向けのデザート。ほろ苦さと甘さのバランスが絶妙で、コーヒーとの相性も抜群です。
+            </p>
+            <a href="#" class="campaign__left--button">View More</a>
+          </div>
+          <div class="campaign__right">
+            <img src="./images/img8.jpg" alt=""
+              class="js-zooming campaign__right--image" width="547"
+              height="346">
+          </div>
+        </div>
+      </section>
+      <section class="pickup">
+        <img src="./images/img9.jpg" alt=""
+          class="background-full" width="500" height="343">
+        <div class="pickup__content">
+          <h3 class="pickup__content--title">心落ち着くリラックス空間</h3>
+          <p class="pickup__content--detail">
+            K cafe では、落ち着いた照明と心地よい音楽、リラックスできるインテリアで皆様をお迎えします。日常の喧騒から離れて、ゆったりと過ごせる場所をご提供します。</p>
+        </div>
+      </section>
+      <section class="info">
+        <div class="info__wrap">
+          <a href="#" class="info__wrap--card">
+            <h4>店舗案内</h4>
+            <p>お近くの店舗を検索いただけます。</p>
+            <span class="fa-solid fa-angle-right" aria-hidden="true"></span>
+          </a>
+          <a href="#" class="info__wrap--card">
+            <h4>採用情報</h4>
+            <p>一緒に働く仲間を募集しています。</p>
+            <span class="fa-solid fa-angle-right" aria-hidden="true"></span>
+          </a>
+          <a href="#" class="info__wrap--card">
+            <h4>K cafeについて</h4>
+            <p>K cafeについて詳しく紹介しています。</p>
+            <span class="fa-solid fa-angle-right" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__sns">
+          <a href="" class="footer__sns--btn footer__sns--twitter"
+            aria-label="Twitterをチェック">
+            <span class="fa-brands fa-twitter"></span>
+          </a>
+          <a href="" class="footer__sns--btn footer__sns--facebook"
+            aria-label="Facebookをチェック">
+            <span class="fa-brands fa-facebook"></span>
+          </a>
+          <a href="" class="footer__sns--btn footer__sns--insta"
+            aria-label="インスタをチェック">
+            <span class="fa-brands fa-instagram"></span>
+          </a>
+          <a href="" class="footer__sns--btn footer__sns--youtube"
+            aria-label="YouTubeをチェック">
+            <span class="fa-brands fa-youtube"></span>
+          </a>
+        </div>
+        <nav class="footer__nav" aria-label="メニュー">
+          <ul class="footer__nav--list">
+            <li>
+              <a href="#menu">MENU</a>
+            </li>
+            <li>
+              <a href="#search">SHOPS</a>
+            </li>
+            <li>
+              <a href="#service">SERVICE</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer__copyright">©K cafe</p>
+    </footer>
+  </body>
+</html>
